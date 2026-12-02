@@ -24,19 +24,21 @@ if __name__ == '__main__':
     button = Button(root, text='Клик', command=clicked) # добавлям кнопку
     button.place(x=100,y=100)
 
-    entry = Entry(root) # добавлям поле ввода
-    entry.place(x=200,y=100)
+    # entry = Entry(root) # добавлям поле ввода
+    # entry.place(x=200,y=100)
 
-    # text = Text(root, wrap='word') # добавлям текст, И ЗАМЕНЯЕМ ПОЛЕ ВВОДА
-    # entry.place(x=100,y=200)
+    text = Text(root, wrap='word') # добавлям текст, И ЗАМЕНЯЕМ ПОЛЕ ВВОДА
+    text.place(x=200,y=100)
 
     languages = ["Python", "JavaScript", "C#", "Java"]
     languages_var = Variable(value=languages)
     listbox = Listbox(listvariable=languages_var) # добавлям список
     listbox.place(x=200, y=200)
 
-    checkbutton = Checkbutton(text='чекбокс') # добавлям чекбокс
-    checkbutton.place(x=100, y=200)
+    checkbutton1 = Checkbutton(text='чекбокс') # добавлям чекбокс
+    checkbutton2 = Checkbutton(text='чекбокс') # добавлям чекбокс
+    checkbutton1.place(x=100, y=200)
+    checkbutton2.place(x=100, y=170)
 
     radiobutton1 = Radiobutton(text='радиокнопка 1', value="Value 1", variable="Value 1") # добавлям радиокнопки
     radiobutton2 = Radiobutton(text='радиокнопка 2', value="Value 2", variable="Value 1") # их должно быть хотя бы две - одна из них будет заполнена по умолчанию
